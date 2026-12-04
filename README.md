@@ -4,10 +4,6 @@
 
 把单条 X（Twitter）推文和它的媒体归档到本地。用 Typora 或其他支持本地图片的 Markdown 编辑器，可以直接查看正文、图片和 GIF 预览；原 MP4 另存，画质和声音不受 GIF 设置影响。
 
-![XPost 2.0 终端截图：输入推文链接、选择导出目录、查看导出结果](assets/terminal-screenshot.png)
-
-*XPost 2.0 的实际终端界面。截图中的链接和本地路径已遮挡。*
-
 ## 能导出什么
 
 | 内容 | 导出结果 |
@@ -96,7 +92,6 @@ Markdown 使用相对路径引用附件。移动或分享时，把 `.md` 和同�
 | `xpost/cli.py`、`xpost/ui.py` | 参数、交互流程和终端界面 |
 | `xpost/fetcher.py`、`xpost/models.py` | 推文请求、解析、数据模型和错误定义 |
 | `xpost/media.py`、`xpost/exporter.py` | 媒体下载、GIF 转换和 Markdown 导出 |
-| `assets/` | 终端截图与设计素材；项目当前只提供命令行界面 |
 | [使用说明.md](使用说明.md) | 详细操作、登录态设置、参数和故障排查 |
 
 请仅归档你有权访问和保存的内容，转发或公开发布时注意原作者的版权与隐私。

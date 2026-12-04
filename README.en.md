@@ -4,10 +4,6 @@
 
 Save an X (Twitter) post and its media to your computer. Open the exported Markdown in Typora or another editor that supports local images to read the post and preview its images and GIFs. Downloaded MP4s are kept separately, so GIF settings do not affect their quality or audio.
 
-![XPost 2.0 terminal screenshot showing the post URL prompt, export directory, and results](assets/terminal-screenshot.png)
-
-*XPost 2.0 in use. The post link and local paths are redacted.*
-
 ## What you can export
 
 | Content | Exported data |
@@ -96,7 +92,6 @@ Media links in Markdown are relative. When moving or sharing an export, keep the
 | `xpost/cli.py`, `xpost/ui.py` | CLI options, workflow, and terminal UI |
 | `xpost/fetcher.py`, `xpost/models.py` | Post retrieval, parsing, data models, and errors |
 | `xpost/media.py`, `xpost/exporter.py` | Media downloads, GIF conversion, and Markdown export |
-| `assets/` | Terminal screenshot and design assets. XPost currently has no web UI. |
 | [使用说明.md](使用说明.md) | Detailed guide, including login mode, options, and troubleshooting (Simplified Chinese) |
 
 Only archive content you are allowed to access and save. Respect the original author's rights and privacy when sharing exports.
