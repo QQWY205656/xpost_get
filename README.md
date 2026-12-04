@@ -1,10 +1,12 @@
 # XPost — X 推文转 Markdown
 
+**简体中文** | [English](README.en.md)
+
 把单条 X（Twitter）推文和它的媒体归档到本地。用 Typora 或其他支持本地图片的 Markdown 编辑器，可以直接查看正文、图片和 GIF 预览；原 MP4 另存，画质和声音不受 GIF 设置影响。
 
-![XPost 2.0 终端界面设计示意](assets/preview-cli-ui.jpg)
+![XPost 2.0 终端截图：输入推文链接、选择导出目录、查看导出结果](assets/terminal-screenshot.png)
 
-*上图为终端界面设计示意。实际导出格式和视频参数以程序输出为准。*
+*XPost 2.0 的实际终端界面。截图中的链接和本地路径已遮挡。*
 
 ## 能导出什么
 
@@ -22,11 +24,11 @@
 
 需要 **Python 3.10+**，无需 `pip install`。推荐在 Windows Terminal 中打开 PowerShell。若要生成 GIF 或读取视频参数，请安装 [FFmpeg](https://ffmpeg.org/download.html) 和 FFprobe，并把可执行文件所在目录加入 `PATH`。不安装这两个工具也可以下载 MP4。
 
-有仓库访问权限时，可以克隆项目，或在仓库页面选择 **Code → Download ZIP** 并解压到本地：
+可以克隆项目，或在仓库页面选择 **Code → Download ZIP** 并解压到本地：
 
 ```powershell
-git clone https://github.com/QQWY205656/xpost_get_files.git
-Set-Location .\xpost_get_files
+git clone https://github.com/QQWY205656/xpost_get.git
+Set-Location .\xpost_get
 ```
 
 在项目根目录检查版本并启动：
@@ -94,7 +96,7 @@ Markdown 使用相对路径引用附件。移动或分享时，把 `.md` 和同�
 | `xpost/cli.py`、`xpost/ui.py` | 参数、交互流程和终端界面 |
 | `xpost/fetcher.py`、`xpost/models.py` | 推文请求、解析、数据模型和错误定义 |
 | `xpost/media.py`、`xpost/exporter.py` | 媒体下载、GIF 转换和 Markdown 导出 |
-| `assets/` | 界面与配色设计素材；项目当前只提供命令行界面 |
+| `assets/` | 终端截图与设计素材；项目当前只提供命令行界面 |
 | [使用说明.md](使用说明.md) | 详细操作、登录态设置、参数和故障排查 |
 
 请仅归档你有权访问和保存的内容，转发或公开发布时注意原作者的版权与隐私。

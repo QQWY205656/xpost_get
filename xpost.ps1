@@ -6,7 +6,7 @@ $ErrorActionPreference = 'Stop'
 
 $entry = Join-Path -Path $PSScriptRoot -ChildPath 'x_post_to_md.py'
 if (-not (Test-Path -LiteralPath $entry -PathType Leaf)) {
-    [Console]::Error.WriteLine('找不到 x_post_to_md.py，请确认 xpost_get_files 目录完整。')
+    [Console]::Error.WriteLine('找不到 x_post_to_md.py，请确认项目目录完整。')
     exit 1
 }
 
